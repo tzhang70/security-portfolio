@@ -12,7 +12,8 @@ Live multi-user Azure training tenant, Reader access
 
 2. I headed over to Microsoft Defender for Cloud's security alerts and found an alert named "Malicious blob uploaded to storage account". Defender for Cloud lets me know that a file with the malware type "Virus:DOS/EICAR_Test_File" was uploaded and that it is used in Lateral Movement attacks. 
 <img width="333" height="694" alt="image" src="https://github.com/user-attachments/assets/f0cc9407-4d6c-4f69-a2dd-98e5f5f073d1" /> 
-<img width="661" height="614" alt="image" src="https://github.com/user-attachments/assets/6af2eb7c-60a7-4610-9340-9c55760d8dd7" />
+<img width="590" height="548" alt="image" src="https://github.com/user-attachments/assets/40fda33f-8766-4e15-adf3-e79cab1a781a" />
+
 
 3. I went to the recommendations tab in Microsoft Defender for Cloud and found that Defender for Cloud had already given a warning that this misconfiguration could cause issues leaving the storage exposed to the public. The Risk Level was set to "Not Evaluated" so someone must have someone at MadHatLabs probably clicked the button "risk accepted" or "mitigated elsewhere".
 <img width="407" height="669" alt="image" src="https://github.com/user-attachments/assets/2eb7fc9b-e38d-4c4c-be40-eec96ff69c8b" />
