@@ -17,5 +17,5 @@ Contact: t.zhang700@yahoo.com · https://www.linkedin.com/in/thomzhang/
 | 6 | Bucket Looting | Storage exposure hunting | [Write Up, week 6](https://github.com/tzhang70/security-portfolio/blob/main/Looting%20Buckets/Looting%20Buckets.md) |
 | 7 | Find the Anomaly | Log analysis and KQL | [Write Up, week 7](https://github.com/tzhang70/security-portfolio/blob/main/Find%20the%20Anomaly/Find%20the%20Anomaly.md) |
 | 8 | Hunt the Threat | SIEM operations (Sentinel) | [Write Up, week 8](https://github.com/tzhang70/security-portfolio/blob/main/Threat%20Hunt/Threat%20Hunt.md) |
-| 9 | Score the Tenant | Cloud security posture | coming, week 9 |
+| 9 | Score the Tenant | Cloud security posture | [Write Up, week 9](https://github.com/tzhang70/security-portfolio/blob/main/Score%20the%20Tenant/Score%20the%20Tenant.md) |
 | 10 | The Breach (capstone) | Full incident investigation | coming, week 10 |
